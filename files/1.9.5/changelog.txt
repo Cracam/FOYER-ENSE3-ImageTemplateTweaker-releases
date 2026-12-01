@@ -1,4 +1,0 @@
-* add shortcuts to imageloaderinterfaces
-* improve main tutotial style
-* add glw on add skeleton if no skeleton loaded
-* add a shortcut to addskeleton tutorial if no skeleton loaded
