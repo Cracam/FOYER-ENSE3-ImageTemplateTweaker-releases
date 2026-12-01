@@ -1,0 +1,5 @@
+* correct info point bug
+* add a glow to add skeleton if no skeleton are loaded
+* add a button directing to tutorial add skeleton if user go to new desing
+* add shortcut to imageloader interface
+* add enter shortcut for defeult design selection on loading
