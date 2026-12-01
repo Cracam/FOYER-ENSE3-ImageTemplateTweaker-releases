@@ -1,0 +1,3 @@
+* add tutorial on every interface
+* correct coloring bug on skeleton interface linked layers
+* add a copy paste function for the skin interfaces
