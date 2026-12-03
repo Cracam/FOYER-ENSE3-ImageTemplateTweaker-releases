@@ -1,0 +1,2 @@
+* bug imageloader interface size 
+* add the full working skeletton edit
