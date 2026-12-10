@@ -1,0 +1,1 @@
+* add the pixaby APi link into image loader interface
