@@ -1,0 +1,1 @@
+- add an access to library pixabay that allow the user to download image from a bank inside the image editor.
